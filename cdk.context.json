@@ -1,0 +1,8 @@
+{
+  "userList": [
+    "htate"
+  ],
+  "appName": "ClaudeCode",
+  "environment": "production",
+  "sourceModelId": "us.anthropic.claude-sonnet-4-20250514-v1:0"
+}
